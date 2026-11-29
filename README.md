@@ -8,6 +8,8 @@ by Hazime Sendo (ORCID 0009-0007-3285-0308), prepared for submission to
 
 Repository: https://github.com/Hazime-Sendo/duft-core
 
+> **Release v2.0.0 (DUFT v5.4 reproduction package).** The directory [`duft_v5_4/`](duft_v5_4/) adds the code, regression tests, validated-enclosure records and a fixed-input reproduction runner for the later manuscript *"Damped Hamiltonian gauge dynamics on compact manifolds: …"* (v5.4). Everything described below (v1.0.x: `src/`, `scripts/`, `validation/`) is unchanged and remains available under the tags v1.0.0 and v1.0.1. See [`duft_v5_4/README.md`](duft_v5_4/README.md).
+
 ## Repository layout
 
 ```
@@ -119,4 +121,5 @@ Version 2.0 (see `LICENSE`). The manuscript is licensed separately
 ## Citation
 
 Please cite the manuscript and the Zenodo archive of this repository
-10.5281/zenodo.24096164
+10.5281/zenodo.24096164 (concept DOI: resolves to the latest version).
+The Version DOI of release v2.0.0 will be added here after it has been issued; reproduction results should cite the Version DOI of the release that was run.

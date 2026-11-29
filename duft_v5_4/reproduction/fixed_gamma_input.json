@@ -1,0 +1,114 @@
+{
+ "description": "A-004 fixed gamma input: the 18 baseline gamma values (binary64, exact dyadic rationals). Source: baseline results/v53_cert_audit.json evidence_production of the A-002 public release package.",
+ "n": 18,
+ "rows": [
+  {
+   "expected_side": -1,
+   "gamma_exact": "5815522416349853/288230376151711744",
+   "gamma_hex": "0x1.4a92fd3cf529dp-6",
+   "index": 1
+  },
+  {
+   "expected_side": 1,
+   "gamma_exact": "6044698511414423/288230376151711744",
+   "gamma_hex": "0x1.5799f0b8c1497p-6",
+   "index": 2
+  },
+  {
+   "expected_side": -1,
+   "gamma_exact": "6433650204772543/288230376151711744",
+   "gamma_hex": "0x1.6db5eeb1088bfp-6",
+   "index": 3
+  },
+  {
+   "expected_side": 1,
+   "gamma_exact": "6876121391875583/288230376151711744",
+   "gamma_hex": "0x1.86dcbc4fec5ffp-6",
+   "index": 4
+  },
+  {
+   "expected_side": -1,
+   "gamma_exact": "7383979542298745/288230376151711744",
+   "gamma_hex": "0x1.a3bb0b5a5c079p-6",
+   "index": 5
+  },
+  {
+   "expected_side": 1,
+   "gamma_exact": "7972882471052097/288230376151711744",
+   "gamma_hex": "0x1.c534b5b85e341p-6",
+   "index": 6
+  },
+  {
+   "expected_side": -1,
+   "gamma_exact": "4331961821509529/144115188075855872",
+   "gamma_hex": "0x1.ec7caeb1a6f32p-6",
+   "index": 7
+  },
+  {
+   "expected_side": 1,
+   "gamma_exact": "1185777054469839/36028797018963968",
+   "gamma_hex": "0x1.0d9d4f0753b3cp-5",
+   "index": 8
+  },
+  {
+   "expected_side": -1,
+   "gamma_exact": "655069287367955/18014398509481984",
+   "gamma_hex": "0x1.29e41a16a2898p-5",
+   "index": 9
+  },
+  {
+   "expected_side": 1,
+   "gamma_exact": "1463671053959533/36028797018963968",
+   "gamma_hex": "0x1.4cccde4f505b4p-5",
+   "index": 10
+  },
+  {
+   "expected_side": -1,
+   "gamma_exact": "3316028745702879/72057594037927936",
+   "gamma_hex": "0x1.78fd236e7bbbep-5",
+   "index": 11
+  },
+  {
+   "expected_side": 1,
+   "gamma_exact": "955979845036865/18014398509481984",
+   "gamma_hex": "0x1.b2bab389b5a08p-5",
+   "index": 12
+  },
+  {
+   "expected_side": -1,
+   "gamma_exact": "2257946837806843/36028797018963968",
+   "gamma_hex": "0x1.00b2e6e60ddf6p-4",
+   "index": 13
+  },
+  {
+   "expected_side": 1,
+   "gamma_exact": "689308163117935/9007199254740992",
+   "gamma_hex": "0x1.3976081a09b78p-4",
+   "index": 14
+  },
+  {
+   "expected_side": -1,
+   "gamma_exact": "7082250392314895/72057594037927936",
+   "gamma_hex": "0x1.92944ead8240fp-4",
+   "index": 15
+  },
+  {
+   "expected_side": 1,
+   "gamma_exact": "4951690994011991/36028797018963968",
+   "gamma_hex": "0x1.1978966bc4f57p-3",
+   "index": 16
+  },
+  {
+   "expected_side": -1,
+   "gamma_exact": "8249806276048341/36028797018963968",
+   "gamma_hex": "0x1.d4f27b48cb5d5p-3",
+   "index": 17
+  },
+  {
+   "expected_side": 1,
+   "gamma_exact": "1320927922315483/2251799813685248",
+   "gamma_hex": "0x1.2c581fe55836cp-1",
+   "index": 18
+  }
+ ]
+}

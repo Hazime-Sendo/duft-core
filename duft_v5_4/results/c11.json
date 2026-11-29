@@ -1,0 +1,47 @@
+{
+ "T1": {
+  "H0_below": 0.1124,
+  "any_cross": false
+ },
+ "T2": {
+  "H0": 0.5324,
+  "gamma_c": 0.6682766147858588,
+  "sign_changes_on_grid": 1,
+  "interval": true
+ },
+ "T3": {
+  "bound_p0_over_distance": 1.25,
+  "gamma_c": 0.6682766147858588,
+  "holds": true
+ },
+ "T2T3_random": {
+  "tested": 33,
+  "violations": 0
+ },
+ "T4": {
+  "q0": -0.2,
+  "p0": 1.5,
+  "n_sign_changes": 9,
+  "change_gammas": [
+   0.034887218045112786,
+   0.03984962406015038,
+   0.04481203007518797,
+   0.05473684210526317,
+   0.06466165413533835,
+   0.08451127819548873,
+   0.1142857142857143,
+   0.1688721804511278,
+   0.34255639097744367
+  ],
+  "n_right_intervals": 5
+ },
+ "2D_search": {
+  "tested": 119,
+  "with_multiple_intervals": 0,
+  "example": null
+ },
+ "pass_T1": true,
+ "pass_T2": true,
+ "pass_T3": true,
+ "pass_T4_multi_interval_found": true
+}

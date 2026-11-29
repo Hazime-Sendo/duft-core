@@ -1,0 +1,65 @@
+{
+ "rows": [
+  {
+   "gamma": 10,
+   "err_uncorr": 0.026435447061571846,
+   "err_slip": 0.0010131646349886218,
+   "w_bound_violation": 0.0,
+   "Pmax": 0.9,
+   "theorem_bound": 3.500858018849501,
+   "ratio_err_over_bound": 0.0002894046629521929
+  },
+  {
+   "gamma": 20,
+   "err_uncorr": 0.012654651045915023,
+   "err_slip": 0.00023397259774508654,
+   "w_bound_violation": 0.0,
+   "Pmax": 0.9,
+   "theorem_bound": 0.8212120885341161,
+   "ratio_err_over_bound": 0.00028491129272431126
+  },
+  {
+   "gamma": 40,
+   "err_uncorr": 0.006212980201941634,
+   "err_slip": 5.7006645054909135e-05,
+   "w_bound_violation": 0.0,
+   "Pmax": 0.9,
+   "theorem_bound": 0.19884352486618798,
+   "ratio_err_over_bound": 0.0002866909802231269
+  },
+  {
+   "gamma": 80,
+   "err_uncorr": 0.0030810003491037108,
+   "err_slip": 1.4124871679582302e-05,
+   "w_bound_violation": 0.0,
+   "Pmax": 0.9,
+   "theorem_bound": 0.04892156309676895,
+   "ratio_err_over_bound": 0.00028872486456826206
+  },
+  {
+   "gamma": 160,
+   "err_uncorr": 0.0015345062938918327,
+   "err_slip": 3.519127996704951e-06,
+   "w_bound_violation": 0.0,
+   "Pmax": 0.9,
+   "theorem_bound": 0.012132856498105549,
+   "ratio_err_over_bound": 0.00029004942053459837
+  },
+  {
+   "gamma": 320,
+   "err_uncorr": 0.0007658015666178454,
+   "err_slip": 8.785080373503692e-07,
+   "w_bound_violation": 0.0,
+   "Pmax": 0.9,
+   "theorem_bound": 0.0030210929312547404,
+   "ratio_err_over_bound": 0.00029079146432794484
+  }
+ ],
+ "slope_uncorrected": -1.0197184828237735,
+ "slope_slip_corrected": -2.0388899751614566,
+ "M2_bound": 2.237243205030021,
+ "pass_slope_uncorr": true,
+ "pass_slope_slip": true,
+ "pass_theorem_bound": true,
+ "pass_w_bound": true
+}

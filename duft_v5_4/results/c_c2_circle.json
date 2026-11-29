@@ -1,0 +1,7 @@
+{
+ "slope_noslip_unif": -1.0124290199552954,
+ "slope_slip_unif": -2.038481216591068,
+ "slope_slip_fixedT": -1.9938279985361522,
+ "pass_noslip_order1": true,
+ "pass_slip_order2": true
+}

@@ -1,0 +1,51 @@
+name: duft-v5_4-verify
+# Integrity, abnormal-case tests of the checking code, pytest (16) and the stored-record audit run on every push/PR that touches duft_v5_4.
+# The 18-point validated certification (about 5 minutes) runs on manual dispatch (workflow_dispatch, ode=run) or on release tags.
+on:
+  pull_request:
+    paths: ["duft_v5_4/**", ".github/workflows/duft-v5_4-verify.yml"]
+  push:
+    branches: [main]
+    tags: ["v*"]
+    paths: ["duft_v5_4/**", ".github/workflows/duft-v5_4-verify.yml"]
+  workflow_dispatch:
+    inputs:
+      ode:
+        description: "run | stored | skip"
+        default: "stored"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned dependencies
+        run: pip install -r duft_v5_4/environment/requirements.txt
+      - name: Integrity of the subtree
+        run: cd duft_v5_4 && sha256sum -c SHA256SUMS
+      - name: Abnormal-case tests of the checking code
+        run: |
+          cd duft_v5_4
+          python3 -B reproduction/test_baseline_compare_v2.py results/v53_cert_audit.json
+          python3 -B reproduction/test_fixed_gamma_input.py reproduction/fixed_gamma_input.json .
+          python3 -B reproduction/test_run_reproduction.py .
+      - name: Reproduction runner
+        env:
+          ODE_MODE: ${{ (github.event_name == 'workflow_dispatch' && inputs.ode) || (startsWith(github.ref, 'refs/tags/') && 'run') || 'stored' }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/out_root"
+          python3 -B duft_v5_4/reproduction/run_reproduction.py --root duft_v5_4 --out "$RUNNER_TEMP/out_root/run" --ode "$ODE_MODE" --pytest run
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: duft-v5_4-evidence
+          path: |
+            ${{ runner.temp }}/out_root/run
+            !${{ runner.temp }}/out_root/run/work
+          retention-days: 90

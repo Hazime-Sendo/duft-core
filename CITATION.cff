@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0007-3285-0308"
 repository-code: "https://github.com/Hazime-Sendo/duft-core"
 license: Apache-2.0
+version: v2.0.0
 # doi: TO BE INSERTED after the Zenodo release
 preferred-citation:
   type: article
