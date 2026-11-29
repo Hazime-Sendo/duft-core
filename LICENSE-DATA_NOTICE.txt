@@ -1,0 +1,10 @@
+DUFT / duft-core v2.0.0 — licence scope notice (supplement to the archived release; deposited as a separate file; the release ZIP is unchanged)
+
+Copyright (c) 2026 Hazime Sendo. ORCID 0009-0007-3285-0308.
+
+1. Source code (e.g. src/, scripts/, duft_v5_4/code/, duft_v5_4/reproduction/ and test code): Apache License, Version 2.0 (file LICENSE in the release ZIP).
+2. Original research data, numerical results and verification records produced by the author (e.g. data/, results/, duft_v5_4/data/, duft_v5_4/results/ including the stored 18-point validated-enclosure records, logs, JSON records and the Colab execution evidence): Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ . Attribution: cite the Version DOI of the record.
+3. Statements inside the release ZIP that the licence of data/results is "to be confirmed" (duft_v5_4/README.md, duft_v5_4/docs) are superseded by this notice. The ZIP itself was not modified.
+4. The manuscript, its figures and its text are NOT part of this record; their licence is separate and not granted by this notice.
+5. Third-party materials (e.g. Python packages installed by the user: NumPy, SciPy, SymPy, mpmath, python-flint, pytest, hypothesis, z3-solver, matplotlib; and tools such as Python or LaTeX) are not redistributed in the ZIP and keep their own copyrights and licences (see duft_v5_4/environment/THIRD_PARTY_DEPENDENCIES.md).
+No warranty. Where a file carries its own licence notice, that notice governs that file.
