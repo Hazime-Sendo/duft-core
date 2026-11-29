@@ -9,7 +9,15 @@ authors:
 repository-code: "https://github.com/Hazime-Sendo/duft-core"
 license: Apache-2.0
 version: v2.0.0
-# doi: to be inserted by insert_version_doi.py after the Zenodo release (separate PR)
+date-released: 2026-11-29
+doi: 10.5281/zenodo.24641515
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24641515
+    description: "Version DOI of release v2.0.0 (cite for reproduction results)"
+  - type: doi
+    value: 10.5281/zenodo.24096164
+    description: "Concept DOI (all versions; resolves to the latest version)"
 preferred-citation:
   type: unpublished
   authors:

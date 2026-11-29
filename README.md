@@ -114,12 +114,14 @@ items 8-9 for corrections made after an independent review.
 
 ## License
 
-The code (`src/`, `scripts/`) is licensed under the Apache License,
-Version 2.0 (see `LICENSE`). The manuscript is licensed separately
-(CC BY-SA 4.0) and is not part of this repository.
+The code (`src/`, `scripts/`, `duft_v5_4/code/`, `duft_v5_4/reproduction/`) is licensed under the Apache License,
+Version 2.0 (see `LICENSE`). Original research data, numerical results and verification records
+(`data/`, `results/`, `duft_v5_4/data/`, `duft_v5_4/results/`) are licensed under CC BY 4.0; the scope is stated in
+`LICENSE-DATA_NOTICE.txt`. The manuscript is not part of this repository, and its licence is not decided or granted here.
+Third-party materials keep their own copyrights and licences.
 
 ## Citation
 
 Please cite the manuscript and the Zenodo archive of this repository
 10.5281/zenodo.24096164 (concept DOI: resolves to the latest version).
-The Version DOI of release v2.0.0 will be added here after it has been issued; reproduction results should cite the Version DOI of the release that was run.
+Version DOI of release v2.0.0 (cite this for reproduction results): https://doi.org/10.5281/zenodo.24641515 . Concept DOI (all versions): https://doi.org/10.5281/zenodo.24096164 .
