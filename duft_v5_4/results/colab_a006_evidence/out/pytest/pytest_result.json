@@ -1,0 +1,8 @@
+{
+ "exit_code": 0,
+ "passed": 16,
+ "failed": 0,
+ "expected": 16,
+ "elapsed_s": 37.3,
+ "command": "python -m pytest -q -p no:cacheprovider tests (cwd code/)"
+}

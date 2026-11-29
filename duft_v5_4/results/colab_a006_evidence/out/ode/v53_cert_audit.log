@@ -1,0 +1,21 @@
+{'gamma': 0.020176646521422915, 'side_independent': 0, 'steps': 2027, 'width': 0.0010086445014253717, 'side_flint': -1, 'seconds': 21.9}
+{'gamma': 0.02097176082590532, 'side_independent': 0, 'steps': 2033, 'width': 0.0010118185203815357, 'side_flint': 1, 'seconds': 22.6}
+{'gamma': 0.022321208092883845, 'side_independent': 0, 'steps': 2045, 'width': 0.0010132045358780461, 'side_flint': -1, 'seconds': 21.3}
+{'gamma': 0.023856338404305785, 'side_independent': 0, 'steps': 2061, 'width': 0.0010076392293118346, 'side_flint': 1, 'seconds': 23.0}
+{'gamma': 0.025618325316316224, 'side_independent': 0, 'steps': 2083, 'width': 0.0010419990431439613, 'side_flint': -1, 'seconds': 23.0}
+{'gamma': 0.027661492787476098, 'side_independent': 0, 'steps': 2110, 'width': 0.0010327901263387277, 'side_flint': 1, 'seconds': 21.6}
+{'gamma': 0.030059023475231324, 'side_independent': 0, 'steps': 2142, 'width': 0.0010141388147085033, 'side_flint': -1, 'seconds': 23.4}
+{'gamma': 0.03291192469861534, 'side_independent': 0, 'steps': 2163, 'width': 0.0010099063193351842, 'side_flint': 1, 'seconds': 23.9}
+{'gamma': 0.03636365027803484, 'side_independent': 0, 'steps': 2155, 'width': 0.0010067103400655535, 'side_flint': -1, 'seconds': 23.9}
+{'gamma': 0.040625032614581086, 'side_independent': 1, 'steps': 2148, 'width': 8.865085416610892e-05, 'side_flint': 1, 'seconds': 22.7}
+{'gamma': 0.04601914329747768, 'side_independent': -1, 'steps': 1890, 'width': 4.507425737634231e-08, 'side_flint': -1, 'seconds': 21.0}
+{'gamma': 0.053067541751875835, 'side_independent': 1, 'steps': 1634, 'width': 2.4237179352328575e-11, 'side_flint': 1, 'seconds': 17.0}
+{'gamma': 0.06267061419281802, 'side_independent': -1, 'steps': 1377, 'width': 1.2243212800057127e-14, 'side_flint': -1, 'seconds': 14.7}
+{'gamma': 0.07652857937556046, 'side_independent': 1, 'steps': 1120, 'width': 5.920886626529162e-18, 'side_flint': 1, 'seconds': 12.2}
+{'gamma': 0.0982859681463568, 'side_independent': -1, 'steps': 863, 'width': 2.64440163315146e-21, 'side_flint': -1, 'seconds': 9.8}
+{'gamma': 0.1374370338095285, 'side_independent': 1, 'steps': 605, 'width': 9.557888213688547e-25, 'side_flint': 1, 'seconds': 5.7}
+{'gamma': 0.2289781219091497, 'side_independent': -1, 'steps': 347, 'width': 2.0399043776440098e-28, 'side_flint': -1, 'seconds': 3.8}
+{'gamma': 0.5866098372899677, 'side_independent': 1, 'steps': 151, 'width': 7.253588926128286e-32, 'side_flint': 1, 'seconds': 2.6}
+{'pass_robustness_same_sides': True, 'pass_soundness': True, 'independent_certified_points': 9, 'pass_independent_agrees_where_certified': True, 'pass_all_18': True, 'alternation_ok': True, 'n_right_points': 9, 'pass_nine_components': True}
+
+--- stderr ---

@@ -19,7 +19,7 @@ This subtree is **additive**: the earlier content of the repository (`src/`, `sc
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r duft_v5_4/environment/requirements.txt
 ```
-Reference environment: Python 3.13.18; exact versions in `environment/requirements.txt`. Other Python versions may work but are not part of the reference record (a Google Colab run has been reported by the author; its evidence archive is not part of this release).
+Reference environment: Python 3.13.18; exact versions in `environment/requirements.txt`. Other Python versions may work but are not part of the reference record (a Google Colab execution of the A-006 package layout is documented in `results/colab_a006_evidence/`; it is a same-code, other-environment run).
 
 ## Reproduce (run from the repository root; the output directory must be NEW and OUTSIDE the repository)
 | goal | command | time |

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software, please cite it as below. Reproduction results should cite the Version DOI of the release that was run."
 title: "duft-core: numerical verification code for Dynamic Unified Field Theory (DUFT)"
 type: software
 authors:
@@ -9,11 +9,12 @@ authors:
 repository-code: "https://github.com/Hazime-Sendo/duft-core"
 license: Apache-2.0
 version: v2.0.0
-# doi: TO BE INSERTED after the Zenodo release
+# doi: to be inserted by insert_version_doi.py after the Zenodo release (separate PR)
 preferred-citation:
-  type: article
+  type: unpublished
   authors:
     - family-names: Sendo
       given-names: Hazime
-  title: "Dynamic Unified Field Theory (DUFT): A Hamilton-Gradient Dual Framework with Dissipative Limits, Static Subsets, and Perturbation Growth"
+      orcid: "https://orcid.org/0009-0007-3285-0308"
+  title: "Damped Hamiltonian gauge dynamics on compact manifolds: slip-corrected strong-damping bounds, optimality of the error order and inertial barrier crossing versus settlement, with an SU(3) lattice application"
   status: in-preparation
