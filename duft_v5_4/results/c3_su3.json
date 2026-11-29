@@ -1,0 +1,60 @@
+{
+ "hess_sup_sampled": 0.6464638460101924,
+ "hess_bound_analytic_8/3*beta*(D-1)": 5.333333333333333,
+ "pass_hess": true,
+ "grad_fd_vs_analytic": [
+  0.6425479295302239,
+  0.642547929553832
+ ],
+ "pass_grad": true,
+ "G0_norm_after_projection": 3.616921327385121e-15,
+ "rows": [
+  {
+   "gamma": 5,
+   "theorem_bound": 105.62346665817502,
+   "ratio_err_over_bound": 0.0022879007003228226,
+   "err_uncorr": 0.9791677021355164,
+   "err_slip": 0.24165600333776294,
+   "unitarity_drift": 1.856292900182292e-13,
+   "Gauss_max": 7.446087054643809e-14,
+   "seconds": 0.6
+  },
+  {
+   "gamma": 10,
+   "theorem_bound": 20.62885026892653,
+   "ratio_err_over_bound": 0.0028066289711020896,
+   "err_uncorr": 0.5079509651731317,
+   "err_slip": 0.05789752880529633,
+   "unitarity_drift": 6.550316218444324e-14,
+   "Gauss_max": 3.998537706399078e-15,
+   "seconds": 1.0
+  },
+  {
+   "gamma": 20,
+   "theorem_bound": 4.494800850715133,
+   "ratio_err_over_bound": 0.003115754364016649,
+   "err_uncorr": 0.25486678914683186,
+   "err_slip": 0.014004695366001421,
+   "unitarity_drift": 2.087220033927507e-14,
+   "Gauss_max": 7.470586672568697e-15,
+   "seconds": 2.0
+  },
+  {
+   "gamma": 40,
+   "theorem_bound": 1.044483454260998,
+   "ratio_err_over_bound": 0.0032981776128295577,
+   "err_uncorr": 0.1271128212816013,
+   "err_slip": 0.003444891945814509,
+   "unitarity_drift": 7.327501107098143e-15,
+   "Gauss_max": 1.476162947315823e-14,
+   "seconds": 3.9
+  }
+ ],
+ "slope_uncorr": -0.9831285088546757,
+ "slope_slip": -2.044464805158376,
+ "pass_slope_uncorr": true,
+ "pass_slope_slip": true,
+ "pass_theorem_bound": true,
+ "pass_gauss": true,
+ "pass_unitarity": true
+}

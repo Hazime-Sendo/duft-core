@@ -1,0 +1,172 @@
+{
+ "n_points": 18,
+ "switch_values": [
+  0.020356441248174914,
+  0.02162543872886758,
+  0.02306323666907062,
+  0.02470592927750996,
+  0.026600695538719167,
+  0.028810410262100378,
+  0.03142076682666459,
+  0.03455166799327877,
+  0.03837620136662735,
+  0.04315383120946102,
+  0.0492920163254726,
+  0.05746941564951891,
+  0.06890695293352778,
+  0.08604590232269221,
+  0.11458585412718786,
+  0.17167270721868916,
+  0.3437109790134474
+ ],
+ "rows": [
+  {
+   "gamma": 0.020176646521422915,
+   "certified_side": -1,
+   "numeric_side": -1,
+   "t_cert": 70.55,
+   "H_upper": 0.24984387841306993,
+   "ball_radius": 2.7617378240821313e-33
+  },
+  {
+   "gamma": 0.02097176082590532,
+   "certified_side": 1,
+   "numeric_side": 1,
+   "t_cert": 65.6,
+   "H_upper": 0.24995500924211908,
+   "ball_radius": 2.1718067926802375e-33
+  },
+  {
+   "gamma": 0.022321208092883845,
+   "certified_side": -1,
+   "numeric_side": -1,
+   "t_cert": 61.6,
+   "H_upper": 0.24993811598271887,
+   "ball_radius": 1.8891763664819556e-33
+  },
+  {
+   "gamma": 0.023856338404305785,
+   "certified_side": 1,
+   "numeric_side": 1,
+   "t_cert": 57.6,
+   "H_upper": 0.24991714191587133,
+   "ball_radius": 1.6273842394464576e-33
+  },
+  {
+   "gamma": 0.025618325316316224,
+   "certified_side": -1,
+   "numeric_side": -1,
+   "t_cert": 53.575,
+   "H_upper": 0.2499849437957239,
+   "ball_radius": 1.3736721713684457e-33
+  },
+  {
+   "gamma": 0.027661492787476098,
+   "certified_side": 1,
+   "numeric_side": 1,
+   "t_cert": 49.575,
+   "H_upper": 0.24995960983854762,
+   "ball_radius": 1.1553084549702664e-33
+  },
+  {
+   "gamma": 0.030059023475231324,
+   "certified_side": -1,
+   "numeric_side": -1,
+   "t_cert": 45.575,
+   "H_upper": 0.24992607145678047,
+   "ball_radius": 9.57100577311934e-34
+  },
+  {
+   "gamma": 0.03291192469861534,
+   "certified_side": 1,
+   "numeric_side": 1,
+   "t_cert": 41.575,
+   "H_upper": 0.24988098598120878,
+   "ball_radius": 7.787608314158171e-34
+  },
+  {
+   "gamma": 0.03636365027803484,
+   "certified_side": -1,
+   "numeric_side": -1,
+   "t_cert": 37.55,
+   "H_upper": 0.24997710465824632,
+   "ball_radius": 6.125144349391524e-34
+  },
+  {
+   "gamma": 0.040625032614581086,
+   "certified_side": 1,
+   "numeric_side": 1,
+   "t_cert": 33.55,
+   "H_upper": 0.24991038989498332,
+   "ball_radius": 4.7440179733083875e-34
+  },
+  {
+   "gamma": 0.04601914329747768,
+   "certified_side": -1,
+   "numeric_side": -1,
+   "t_cert": 29.55,
+   "H_upper": 0.24981058133751696,
+   "ball_radius": 3.5503622293849095e-34
+  },
+  {
+   "gamma": 0.053067541751875835,
+   "certified_side": 1,
+   "numeric_side": 1,
+   "t_cert": 25.525,
+   "H_upper": 0.24992407802084682,
+   "ball_radius": 2.5011004055449707e-34
+  },
+  {
+   "gamma": 0.06267061419281802,
+   "certified_side": -1,
+   "numeric_side": -1,
+   "t_cert": 21.525,
+   "H_upper": 0.24972517129458804,
+   "ball_radius": 1.6787720117293098e-34
+  },
+  {
+   "gamma": 0.07652857937556046,
+   "certified_side": 1,
+   "numeric_side": 1,
+   "t_cert": 17.5,
+   "H_upper": 0.24980791847540126,
+   "ball_radius": 1.0079414149568888e-34
+  },
+  {
+   "gamma": 0.0982859681463568,
+   "certified_side": -1,
+   "numeric_side": -1,
+   "t_cert": 13.475,
+   "H_upper": 0.2498673328088367,
+   "ball_radius": 5.163134078030118e-35
+  },
+  {
+   "gamma": 0.1374370338095285,
+   "certified_side": 1,
+   "numeric_side": 1,
+   "t_cert": 9.45,
+   "H_upper": 0.2497465983423046,
+   "ball_radius": 1.9432568077525668e-35
+  },
+  {
+   "gamma": 0.2289781219091497,
+   "certified_side": -1,
+   "numeric_side": -1,
+   "t_cert": 5.425,
+   "H_upper": 0.24881835812706626,
+   "ball_radius": 3.1485644635936394e-36
+  },
+  {
+   "gamma": 0.5866098372899677,
+   "certified_side": 1,
+   "numeric_side": 1,
+   "t_cert": 2.375,
+   "H_upper": 0.24651636826822002,
+   "ball_radius": 9.519325562582334e-39
+  }
+ ],
+ "certified_right_components_lower_bound": 9,
+ "pass_all_certified": true,
+ "pass_agrees_with_numeric": true,
+ "pass_not_an_interval": true
+}

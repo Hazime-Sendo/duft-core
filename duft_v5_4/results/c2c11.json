@@ -1,0 +1,95 @@
+{
+ "sym_slow_exponent": "lambda*(-lambda*theta**2 - 1)",
+ "sym_amplitude_coeffs": [
+  "q0",
+  "p0",
+  "lambda*q0",
+  "2*lambda*p0"
+ ],
+ "pass_sym_exponent": true,
+ "pass_sym_amplitude": true,
+ "minimax_m": 0.16889728265072035,
+ "two_point_lower_bound": 0.16597000995403804,
+ "pass_minimax": true,
+ "thm7_rows": [
+  {
+   "gamma": 20,
+   "min_over_b_sup_err": 0.00044548566386071187,
+   "over_theta2": 0.17819426554428475,
+   "b_opt_times_gamma": 1.0142912480028308
+  },
+  {
+   "gamma": 40,
+   "min_over_b_sup_err": 0.00010832754545220258,
+   "over_theta2": 0.17332407272352413,
+   "b_opt_times_gamma": 1.0063204879942198
+  },
+  {
+   "gamma": 80,
+   "min_over_b_sup_err": 2.672792214364339e-05,
+   "over_theta2": 0.1710587017193177,
+   "b_opt_times_gamma": 1.0029622998076047
+  },
+  {
+   "gamma": 160,
+   "min_over_b_sup_err": 6.639272809166874e-06,
+   "over_theta2": 0.16996538391467197,
+   "b_opt_times_gamma": 1.0014325917220506
+  },
+  {
+   "gamma": 320,
+   "min_over_b_sup_err": 1.654580082943724e-06,
+   "over_theta2": 0.16942900049343734,
+   "b_opt_times_gamma": 1.000704278874942
+  },
+  {
+   "gamma": 640,
+   "min_over_b_sup_err": 4.1299680833550845e-07,
+   "over_theta2": 0.16916349269422426,
+   "b_opt_times_gamma": 1.00034913296501
+  }
+ ],
+ "pass_thm7_lower": true,
+ "S1_energy_confinement_radius": 1.118033988749895,
+ "S1_local_radius_a": 1.5,
+ "S1_rows": [
+  {
+   "gamma": 20,
+   "qmax": 0.5451374555646132,
+   "min_sup_err_over_theta2": 0.09334998929999005
+  },
+  {
+   "gamma": 40,
+   "qmax": 0.5235666310637552,
+   "min_sup_err_over_theta2": 0.08877712611228272
+  },
+  {
+   "gamma": 80,
+   "qmax": 0.5120486424629053,
+   "min_sup_err_over_theta2": 0.08658550211535498
+  },
+  {
+   "gamma": 160,
+   "qmax": 0.5060168597221256,
+   "min_sup_err_over_theta2": 0.0855108386467407
+  },
+  {
+   "gamma": 320,
+   "qmax": 0.5028783765696235,
+   "min_sup_err_over_theta2": 0.08497832488245649
+  }
+ ],
+ "S1_expected_m_times_q0": 0.08444864132536017,
+ "pass_S1": true,
+ "harmonic_I_prediction": 0.34703423054833293,
+ "observed_k_times_gamma_k": [
+  0.3437,
+  0.3434,
+  0.3438,
+  0.344,
+  0.34450000000000003,
+  0.34500000000000003
+ ],
+ "A_at_barrier_energy": 1.3333333333333333,
+ "note_harmonic": "heuristic energy-loss count gamma_k ~ I/(k+delta); proof of infinitely many boundaries and exact law NOT claimed (open task)"
+}

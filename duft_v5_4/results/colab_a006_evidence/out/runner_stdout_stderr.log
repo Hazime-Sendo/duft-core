@@ -1,0 +1,10 @@
+
+=== INTEGRATED VERDICT: PASS | ODE inclusion (new run) and pytest 16/16 both executed and passed
+   environment -> PASS | python 3.13.18, flint 0.9.0
+   package_integrity -> PASS | ledger mismatches: []; release zip sha ok: True
+   release_ledger -> PASS | release SHA256SUMS non-OK count: 0
+   fixed_gamma_input -> PASS | 18 gamma: hex == exact rational == baseline; expected sides alternate L,R,...,R; canonical sha 5e0f5968691a
+   ode_inclusion -> PASS | new 18-point certification with fixed gamma; strict criteria; fresh=True; min margin 1.5056204276120389e-05 (diff vs reported 0.00e+00, reference only)
+   pytest_regression -> PASS | exit 0, 16 passed, 0 failed (expected 16 passed)
+
+--- stderr ---

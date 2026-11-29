@@ -1,0 +1,53 @@
+{
+ "A_quarter_symbolic": "4/3",
+ "pass_A_quarter": true,
+ "H0": 1.3554,
+ "I": 0.34703423054833293,
+ "energy_loss_check": [
+  {
+   "gamma": 0.02,
+   "n_traversals": 17,
+   "max_rel_dev": 0.004865579634286912,
+   "first_rel_dev": 0.00031984080121903513
+  },
+  {
+   "gamma": 0.05,
+   "n_traversals": 6,
+   "max_rel_dev": 0.008773363447247102,
+   "first_rel_dev": 0.0021038008253285406
+  },
+  {
+   "gamma": 0.1,
+   "n_traversals": 3,
+   "max_rel_dev": 0.02720905431409766,
+   "first_rel_dev": 0.009161019464489868
+  }
+ ],
+ "pass_energy_loss": true,
+ "observed_k_gamma_k": [
+  0.3437109790134474,
+  0.3433454144373783,
+  0.3437575623815636,
+  0.34418360929076885,
+  0.3445347646676389,
+  0.34481649389711344,
+  0.3450441142783082,
+  0.3452306496756882,
+  0.34538581229964616,
+  0.34551667993278773,
+  0.3456284350933104,
+  0.34572492314520453,
+  0.34580904200334917,
+  0.3458830098851394,
+  0.3459485500360593,
+  0.3460070196618813,
+  0.34605950121897355
+ ],
+ "fit": {
+  "I_fit": 0.346408841590721,
+  "delta_fit": 0.022657241446416197,
+  "I_theory": 0.34703423054833293,
+  "max_rel_dev_fit": 0.014479947278544883
+ },
+ "status": "heuristic; observation (switch_points) and theoretical estimate (I/(k+delta)) kept separate; infinitely many boundaries, rigorous asymptotics, separatrix error estimates, higher-dim/gauge generalisation: OPEN"
+}

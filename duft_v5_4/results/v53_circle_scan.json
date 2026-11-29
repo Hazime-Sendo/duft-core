@@ -1,0 +1,27 @@
+{
+ "m_times_q0": 0.08444856366949906,
+ "rows": [
+  {
+   "gamma": 40,
+   "min_over_A_over_theta2": 0.08877950822849812,
+   "argmin_A": 0.5250885754129655,
+   "min_over_A_outside_quadratic_region": 0.5925450527359017,
+   "min_outside_over_theta2": 948.0720843774428
+  },
+  {
+   "gamma": 80,
+   "min_over_A_over_theta2": 0.08658603507001317,
+   "argmin_A": 0.5125197085322736,
+   "min_over_A_outside_quadratic_region": 0.6002104070095724,
+   "min_outside_over_theta2": 3841.3466048612636
+  },
+  {
+   "gamma": 160,
+   "min_over_A_over_theta2": 0.08553260906865034,
+   "argmin_A": 0.5062546311110728,
+   "min_over_A_outside_quadratic_region": 0.6040205599387001,
+   "min_outside_over_theta2": 15462.926334430722
+  }
+ ],
+ "pass": true
+}

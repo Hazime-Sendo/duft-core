@@ -1,0 +1,46 @@
+{
+ "sphere": {
+  "rows": [
+   {
+    "gamma": 10,
+    "max_ratio_step2": 0.5167729600997665,
+    "max_ratio_step4": 0.9988234442463113
+   },
+   {
+    "gamma": 20,
+    "max_ratio_step2": 0.5012532857028135,
+    "max_ratio_step4": 0.999686278801346
+   },
+   {
+    "gamma": 40,
+    "max_ratio_step2": 0.4905473960942094,
+    "max_ratio_step4": 0.9999179436716698
+   },
+   {
+    "gamma": 80,
+    "max_ratio_step2": 0.48410158281533605,
+    "max_ratio_step4": 0.9992495446231613
+   }
+  ],
+  "pass_steps": true
+ },
+ "su3": {
+  "rows": [
+   {
+    "gamma": 10,
+    "max_ratio_step2": 0.28456115374457713
+   },
+   {
+    "gamma": 20,
+    "max_ratio_step2": 0.2577382853335895
+   },
+   {
+    "gamma": 40,
+    "max_ratio_step2": 0.26368198346620497
+   }
+  ],
+  "pass_steps": true
+ },
+ "pass_step2_step4_sphere": true,
+ "pass_step2_su3": true
+}
