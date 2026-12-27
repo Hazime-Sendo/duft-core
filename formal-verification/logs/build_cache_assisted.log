@@ -1,0 +1,605 @@
+⚠ [4251/4306] Built FV001.TwoKick (1.6s)
+info: FV001/TwoKick.lean:85:0: 'FV001.conj_barrier' depends on axioms: [propext]
+info: FV001/TwoKick.lean:86:0: 'FV001.fwdProd_eq' depends on axioms: [propext]
+info: FV001/TwoKick.lean:87:0: 'FV001.list_prod_links' depends on axioms: [propext]
+info: FV001/TwoKick.lean:88:0: 'FV001.Q4_eq' depends on axioms: [propext]
+info: FV001/TwoKick.lean:89:0: 'FV001.noncomm_same_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKick.lean:90:0: 'FV001.rev_prod_not_telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4252/4306] Ran FV001.TwoKick:irArts
+⚠ [4302/4342] Built FV001.TwoKickExp (2.0s)
+warning: FV001/TwoKickExp.lean:56:0: automatically included section variable(s) unused in theorem `FV001.Q2_commutes`:
+  [NormedAlgebra ℚ 𝔸]
+  [CompleteSpace 𝔸]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℚ 𝔸] [CompleteSpace 𝔸] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: FV001/TwoKickExp.lean:61:0: 'FV001.Q_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickExp.lean:62:0: 'FV001.commuting_Q_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickExp.lean:63:0: 'FV001.Q2_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4303/4342] Ran FV001.TwoKickExp:irArts
+⚠ [4570/4580] Built FV001.Smoke (810ms)
+warning: FV001/Smoke.lean:3:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+info: FV001/Smoke.lean:19:0: 'FV001.smoke_group' depends on axioms: [propext]
+info: FV001/Smoke.lean:20:0: 'FV001.smoke_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4571/4580] Ran FV001.Smoke:irArts
+⚠ [4573/4664] Built FV001.R2Real (2.8s)
+warning: FV001/R2Real.lean:1:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+warning: FV001/R2Real.lean:37:23: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV001/R2Real.lean:42:23: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV001/R2Real.lean:138:24: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: FV001/R2Real.lean:156:0: 'FV001.Fmin_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/R2Real.lean:157:0: 'FV001.Fmin_gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/R2Real.lean:158:0: 'FV001.Fmin_gap_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/R2Real.lean:159:0: 'FV001.Fmin_tendsto_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/R2Real.lean:160:0: 'FV001.Fmin_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/R2Real.lean:161:0: 'FV001.Fmin_at_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/R2Real.lean:162:0: 'FV001.Fmin_lt_two_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/R2Real.lean:163:0: 'FV001.Fmin_lt_Fmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/R2Real.lean:164:0: 'FV001.cap_active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4574/4664] Ran FV001.R2Real:irArts
+⚠ [5876/5918] Built FV001.TwoKickAlg (6.3s)
+warning: FV001/TwoKickAlg.lean:1:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+warning: FV001/TwoKickAlg.lean:66:49: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV001/TwoKickAlg.lean:71:0: automatically included section variable(s) unused in theorem `FV001.K0_equal_iff`:
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV001/TwoKickAlg.lean:114:5: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV001/TwoKickAlg.lean:114:26: Variable name `h2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV001/TwoKickAlg.lean:171:44: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FV001/TwoKickAlg.lean:171:40: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FV001/TwoKickAlg.lean:171:44: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: FV001/TwoKickAlg.lean:205:0: 'FV001.work_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:206:0: 'FV001.work_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:207:0: 'FV001.dissipation_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:208:0: 'FV001.K0_equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:209:0: 'FV001.I1_sufficient_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:210:0: 'FV001.I1_abs_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:211:0: 'FV001.I1_coeff_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:212:0: 'FV001.I3_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:213:0: 'FV001.I3_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:214:0: 'FV001.I2_commute_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:215:0: 'FV001.I2_commute_half_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV001/TwoKickAlg.lean:216:0: 'FV001.I2_commute_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [5877/5918] Ran FV001.TwoKickAlg:irArts
+⚠ [5882/5939] Built FV001 (758ms)
+⚠ [5883/5939] Ran FV001:irArts
+⚠ [5900/5939] Built FV002.R2Control (1.0s)
+warning: FV002/R2Control.lean:57:54: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+warning: FV002/R2Control.lean:63:15: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+warning: FV002/R2Control.lean:83:44: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5901/5939] Ran FV002.R2Control:irArts
+⚠ [5902/5939] Built FV003.FlatODE (1.4s)
+warning: FV003/FlatODE.lean:24:0: automatically included section variable(s) unused in theorem `FV003.hasDerivAt_expF`:
+  [NormedAlgebra ℚ 𝔸]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℚ 𝔸] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV003/FlatODE.lean:73:35: Variable name `hγ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hγ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5903/5939] Ran FV003.FlatODE:irArts
+⚠ [5904/5939] Built FV002.R2Dynamics (1.3s)
+warning: FV002/R2Dynamics.lean:21:27: This simp argument is unused:
+  uIcc_of_le hT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hT]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FV002/R2Dynamics.lean:45:81: This simp argument is unused:
+  uIcc_of_le hT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hT]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5905/5939] Ran FV002.R2Dynamics:irArts
+⚠ [5906/5939] Built FV004.Taylor (2.6s)
+⚠ [5907/5939] Ran FV004.Taylor:irArts
+⚠ [5908/5939] Built FV003.TwoKickLattice (1.5s)
+warning: FV003/TwoKickLattice.lean:28:8: automatically included section variable(s) unused in theorem `FV003.val_expU`:
+  [NormedAlgebra ℝ 𝔸]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℝ 𝔸] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV003/TwoKickLattice.lean:60:38: Variable name `ht2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV003/TwoKickLattice.lean:176:26: Variable name `hγ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hγ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV003/TwoKickLattice.lean:176:39: Variable name `ht2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV003/TwoKickLattice.lean:176:54: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5909/5944] Built FV002.R2Integrals (1.4s)
+⚠ [5910/5944] Ran FV002.R2Integrals:irArts
+⚠ [5911/5944] Ran FV003.TwoKickLattice:irArts
+⚠ [5913/5944] Built FV005.Lattice (1.6s)
+warning: FV005/Lattice.lean:29:24: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV005/Lattice.lean:54:0: automatically included section variable(s) unused in theorem `FV005.Tsh_sub`:
+  [Fintype Λ]
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Λ] [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV005/Lattice.lean:60:0: automatically included section variable(s) unused in theorem `FV005.Tsh_Tinv`:
+  [Fintype Λ]
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Λ] [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV005/Lattice.lean:63:0: automatically included section variable(s) unused in theorem `FV005.Tinv_Tsh`:
+  [Fintype Λ]
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Λ] [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV005/Lattice.lean:67:0: automatically included section variable(s) unused in theorem `FV005.ip_Tsh`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV005/Lattice.lean:129:0: automatically included section variable(s) unused in theorem `FV005.Tsh_comm_of_flat`:
+  [Fintype Λ]
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Λ] [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5914/5946] Built FV005.Wilson (1.6s)
+warning: FV005/Wilson.lean:31:0: automatically included section variable(s) unused in theorem `FV005.jet2_exp`:
+  [NormedAlgebra ℚ 𝔸]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℚ 𝔸] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV005/Wilson.lean:36:0: automatically included section variable(s) unused in theorem `FV005.jet2_mul`:
+  [NormedAlgebra ℚ 𝔸]
+  [CompleteSpace 𝔸]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℚ 𝔸] [CompleteSpace 𝔸] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV005/Wilson.lean:55:0: automatically included section variable(s) unused in theorem `FV005.trace_second_order`:
+  [NormedAlgebra ℚ 𝔸]
+  [CompleteSpace 𝔸]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℚ 𝔸] [CompleteSpace 𝔸] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV005/Wilson.lean:70:8: automatically included section variable(s) unused in theorem `FV005.val_eU`:
+  [NormedAlgebra ℝ 𝔸]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℝ 𝔸] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV005/Wilson.lean:72:0: automatically included section variable(s) unused in theorem `FV005.eU_neg`:
+  [NormedAlgebra ℝ 𝔸]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℝ 𝔸] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV005/Wilson.lean:80:0: automatically included section variable(s) unused in theorem `FV005.conj_eU`:
+  [NormedAlgebra ℝ 𝔸]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℝ 𝔸] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV005/Wilson.lean:112:5: Variable name `hτ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hτ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV005/Wilson.lean:125:23: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [smul_mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FV005/Wilson.lean:125:38: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_smul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FV005/Wilson.lean:153:0: automatically included section variable(s) unused in theorem `FV005.plaquette_first_variation_zero`:
+  [NormedAlgebra ℚ 𝔸]
+  [CompleteSpace 𝔸]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℚ 𝔸] [CompleteSpace 𝔸] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5915/5946] Built FV003.MatrixInstance (907ms)
+⚠ [5916/5946] Built FV004.R1Core (5.4s)
+warning: FV004/R1Core.lean:29:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: FV004/R1Core.lean:111:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: FV004/R1Core.lean:146:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [5917/5956] Built FV003.ResourceQuotient (1.4s)
+⚠ [5918/5956] Ran FV003.ResourceQuotient:irArts
+⚠ [5919/5956] Ran FV003.MatrixInstance:irArts
+⚠ [5920/5956] Ran FV004.R1Core:irArts
+⚠ [5921/5956] Ran FV005.Lattice:irArts
+⚠ [5922/5956] Ran FV005.Wilson:irArts
+⚠ [5925/5956] Built FV004.R1Final (1.8s)
+warning: FV004/R1Final.lean:56:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: FV004/R1Final.lean:94:46: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV004/R1Final.lean:106:26: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5926/5956] Ran FV004.R1Final:irArts
+⚠ [5931/5962] Built FV002.R2Extremal (2.6s)
+warning: FV002/R2Extremal.lean:70:0: automatically included section variable(s) unused in theorem `FV002.c_mul_tcap`:
+  ha
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit ha in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV002/R2Extremal.lean:80:0: automatically included section variable(s) unused in theorem `FV002.gStar_left`:
+  hc
+  ha
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hc ha in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV002/R2Extremal.lean:88:28: Variable name `hu0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV002/R2Extremal.lean:108:0: automatically included section variable(s) unused in theorem `FV002.gStar_measurable`:
+  hc
+  ha
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hc ha in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5932/5962] Ran FV002.R2Extremal:irArts
+⚠ [5935/5962] Built FV004 (849ms)
+⚠ [5936/5962] Ran FV004:irArts
+⚠ [5943/5964] Built FV002.R2Optimal (1.5s)
+⚠ [5944/5964] Ran FV002.R2Optimal:irArts
+⚠ [5947/5991] Built FV005.Hessian (2.4s)
+warning: FV005/Hessian.lean:51:47: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FV005/Hessian.lean:49:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FV005/Hessian.lean:50:2: Unused tactic linter: there are no goals left for `try congr 1`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FV005/Hessian.lean:51:2: Unused tactic linter: there are no goals left for `try exact Finset.sum_congr rfl fun p _ => by rw [real_inner_comm]`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FV005/Hessian.lean:123:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: FV005/Hessian.lean:130:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: FV005/Hessian.lean:90:24: This simp argument is unused:
+  mem_sphere_zero_iff_norm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5948/5991] Ran FV005.Hessian:irArts
+⚠ [5956/5991] Built FV002.R2Reach (2.1s)
+warning: FV002/R2Reach.lean:38:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: FV002/R2Reach.lean:77:39: This simp argument is unused:
+  id
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FV002/R2Reach.lean:86:0: automatically included section variable(s) unused in theorem `FV002.const_reach`:
+  hmin
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hmin in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FV002/R2Reach.lean:97:0: automatically included section variable(s) unused in theorem `FV002.reach_A`:
+  hc
+  hmin
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hc hmin in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5957/5991] Ran FV002.R2Reach:irArts
+⚠ [5967/6004] Built FV005.SU3Min (1.1s)
+⚠ [5968/6004] Ran FV005.SU3Min:irArts
+⚠ [5971/6013] Built FV002.R2Theorem (1.4s)
+warning: FV002/R2Theorem.lean:51:0: automatically included section variable(s) unused in theorem `FV002.R2_upper`:
+  hc
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hc in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: FV002/R2Theorem.lean:88:0: 'FV002.cap_integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:89:0: 'FV002.sOf_hasDerivAt_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:90:0: 'FV002.integrableOn_sqrt_sOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:91:0: 'FV002.Fmin_le_fFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:92:0: 'FV002.inf_lt_fFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:93:0: 'FV002.fFlat_gStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:94:0: 'FV002.gStar_adm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:95:0: 'FV002.gStar_feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:96:0: 'FV002.reach_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:97:0: 'FV002.reach_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:98:0: 'FV002.reach_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:99:0: 'FV002.reach_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:100:0: 'FV002.R2_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:101:0: 'FV002.R2_branchA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:102:0: 'FV002.R2_branchB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FV002/R2Theorem.lean:103:0: 'FV002.R2_branchC' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [5972/6013] Ran FV002.R2Theorem:irArts
+⚠ [5978/6013] Built FV002 (1.2s)
+⚠ [5979/6013] Ran FV002:irArts
+⚠ [5983/6013] Built FV006.Damped (3.0s)
+warning: FV006/Damped.lean:32:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: FV006/Damped.lean:39:38: Variable name `hγ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hγ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV006/Damped.lean:106:32: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5984/6013] Ran FV006.Damped:irArts
+⚠ [5986/6013] Built FV003.FlatLattice (1.9s)
+warning: FV003/FlatLattice.lean:23:20: Variable name `hγ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hγ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV003/FlatLattice.lean:70:86: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV003/FlatLattice.lean:103:52: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV003/FlatLattice.lean:104:5: Variable name `hmin` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmin
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5987/6013] Ran FV003.FlatLattice:irArts
+⚠ [5990/6013] Built FV003 (936ms)
+⚠ [5991/6013] Ran FV003:irArts
+⚠ [5994/6013] Built FV006.Terminal (1.9s)
+warning: FV006/Terminal.lean:21:63: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FV006/Terminal.lean:34:52: Unused tactic linter: there are no goals left for `ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [5995/6013] Ran FV006.Terminal:irArts
+⚠ [5996/6013] Built FV006.Exchange (1.2s)
+warning: FV006/Exchange.lean:27:7: Variable name `F` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _F
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5997/6013] Built FV005.Spectrum (2.3s)
+warning: FV005/Spectrum.lean:137:4: This simp argument is unused:
+  Finset.sum_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, Finset.sum_sub_distrib, Finset.sum_add_distrib, ← Finset.mul_sum, ← Finset.sum_mul,
+    Finset.card_univ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FV005/Spectrum.lean:137:22: This simp argument is unused:
+  Finset.card_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, Finset.sum_sub_distrib, Finset.sum_add_distrib, ← Finset.mul_sum, ← Finset.sum_mul,
+    Finset.sum_const]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FV005/Spectrum.lean:144:31: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [5998/6013] Ran FV005.Spectrum:irArts
+⚠ [5999/6013] Ran FV006.Exchange:irArts
+⚠ [6000/6013] Built FV006.Transverse (1.2s)
+warning: FV006/Transverse.lean:29:69: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  Real.exp_natC̲a̲s̲t̲_mul
+⚠ [6001/6013] Built FV006.R1Link (1.3s)
+warning: FV006/R1Link.lean:60:43: Variable name `hV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6002/6013] Built FV006.Geometry (1.3s)
+warning: FV006/Geometry.lean:41:77: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Units.val_mul, add_mul, mul_assoc, Units.mul_inv_cancel_left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FV006/Geometry.lean:44:77: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Units.val_mul, add_mul, mul_assoc, Units.mul_inv_cancel_left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FV006/Geometry.lean:77:0: automatically included section variable(s) unused in theorem `FV006.local_gap_perturb`:
+  [FiniteDimensional ℝ 𝒳]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ 𝒳] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6003/6013] Ran FV006.Geometry:irArts
+⚠ [6004/6013] Ran FV006.Transverse:irArts
+⚠ [6005/6013] Ran FV006.R1Link:irArts
+⚠ [6006/6013] Built FV005 (825ms)
+⚠ [6007/6013] Ran FV005:irArts
+⚠ [6009/6013] Built FV006.Assembly (889ms)
+⚠ [6010/6013] Ran FV006.Assembly:irArts
+⚠ [6011/6013] Built FV006 (792ms)
+⚠ [6012/6013] Ran FV006:irArts
+Build completed successfully (6013 jobs).
+
+real	0m38.866s
+user	0m57.712s
+sys	0m12.511s

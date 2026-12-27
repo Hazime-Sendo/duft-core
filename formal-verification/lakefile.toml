@@ -1,0 +1,26 @@
+name = "FV001"
+defaultTargets = ["FV001", "FV002", "FV003", "FV004", "FV005", "FV006"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "FV001"
+
+[[lean_lib]]
+name = "FV002"
+
+[[lean_lib]]
+name = "FV003"
+
+[[lean_lib]]
+name = "FV004"
+
+[[lean_lib]]
+name = "FV005"
+
+[[lean_lib]]
+name = "FV006"

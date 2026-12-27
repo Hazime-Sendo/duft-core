@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these assets, please cite them as below."
+title: "DUFT–DMRM: Lean 4 Formal Verification Assets"
+type: software
+version: "3.1.0"
+authors:
+  - family-names: Sendo
+    given-names: Hazime
+    orcid: "https://orcid.org/0009-0007-3285-0308"
+    affiliation: "Independent Researcher"
+license: Apache-2.0
+repository-code: "https://github.com/Hazime-Sendo/duft-core"
+abstract: "Lean 4 formal verification assets associated with the DUFT–DMRM research program on damped Hamiltonian dynamics and the geometry of dissipative memory. The assets are conditional or partial formalizations and do not constitute a complete formal verification of the associated manuscript."
+keywords:
+  - Lean 4
+  - Formal Verification
+  - Formalized Mathematics
+  - Damped Hamiltonian Dynamics
+  - Dissipative Memory
+  - Reproducible Research
+# date-released and doi: to be filled in after the release is published (do not state before registration).

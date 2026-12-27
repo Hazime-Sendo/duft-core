@@ -1,0 +1,3 @@
+'ex3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ex3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ex3_3' depends on axioms: [propext, Classical.choice, Quot.sound]

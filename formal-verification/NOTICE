@@ -1,0 +1,5 @@
+DUFT–DMRM: Lean 4 Formal Verification Assets
+Copyright 2026 Hazime Sendo
+
+Licensed under the Apache License, Version 2.0 (see LICENSE) for source code.
+Depends on Mathlib (Apache-2.0) and other Lean community packages, fetched by Lake and not redistributed here.
