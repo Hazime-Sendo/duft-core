@@ -3,6 +3,18 @@ message: "If you use these assets, please cite them as below."
 title: "DUFT–DMRM: Lean 4 Formal Verification Assets"
 type: software
 version: "3.1.0"
+date-released: 2026-12-28
+doi: 10.5281/zenodo.25701221
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25701221
+    description: "Version DOI of release v3.1.0 (cite for these Lean assets)"
+  - type: doi
+    value: 10.5281/zenodo.25701220
+    description: "Concept DOI (all versions of this record)"
+  - type: url
+    value: "https://github.com/Hazime-Sendo/duft-core/releases/tag/v3.1.0"
+    description: "GitHub release v3.1.0 (commit ebb6b3caa10c18d3d5e3b8fa00185a6f81e27206)"
 authors:
   - family-names: Sendo
     given-names: Hazime
@@ -18,4 +30,11 @@ keywords:
   - Damped Hamiltonian Dynamics
   - Dissipative Memory
   - Reproducible Research
-# date-released and doi: to be filled in after the release is published (do not state before registration).
+references:
+  - type: software
+    title: "duft-core: numerical verification code for Dynamic Unified Field Theory (DUFT)"
+    authors:
+      - family-names: Sendo
+        given-names: Hazime
+    doi: 10.5281/zenodo.25652951
+    notes: "Previously published numerical verification and reproduction assets (v3.0.0)."

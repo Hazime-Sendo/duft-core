@@ -18,6 +18,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24096164
     description: "Concept DOI (all versions; resolves to the latest version)"
+  - type: doi
+    value: 10.5281/zenodo.25701221
+    description: "Version DOI of release v3.1.0: Lean 4 formal verification assets in formal-verification/ (separate Zenodo record; concept DOI 10.5281/zenodo.25701220)"
 preferred-citation:
   type: unpublished
   authors:
